@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this code or temporal atlas in your work, please cite the accompanying manuscript."
+title: "A temporal transcriptomic atlas of trilineage differentiation in umbilical cord mesenchymal stromal cells reveals asynchronous, transient and convergent lineage programmes"
+type: software
+authors:
+  - family-names: "Zhang"
+    given-names: "Zhen"
+    affiliation: "Shenzhen Institute for Drug Control"
+  - family-names: "Deng"
+    given-names: "Sisi"
+    affiliation: "Shenzhen Institute for Drug Control"
+  - family-names: "Xu"
+    given-names: "Yangmei"
+    affiliation: "Guangdong-Hong Kong-Macao Greater Bay Area Center for Drug Evaluation and Inspection of National Medical Products Administration"
+  - family-names: "Xu"
+    given-names: "Chunqi"
+    affiliation: "Shenzhen Institute for Drug Control"
+  - family-names: "Ma"
+    given-names: "Tengjiao"
+    affiliation: "Guangzhou National Laboratory"
+  - family-names: "Li"
+    given-names: "Jiawei"
+    affiliation: "Guangdong-Hong Kong-Macao Greater Bay Area Center for Drug Evaluation and Inspection of National Medical Products Administration"
+  - family-names: "Chen"
+    given-names: "Ning"
+    affiliation: "Shenzhen Institute for Drug Control"
+  - family-names: "Qin"
+    given-names: "Meirong"
+    affiliation: "Shenzhen Institute for Drug Control"
+  - family-names: "Wang"
+    given-names: "Ping"
+    affiliation: "Shenzhen Institute for Drug Control"
+version: "1.0.0"
+date-released: "2026-11-23"
+license: "MIT"
+repository-code: "https://github.com/zhenzhensiat/hucmsc-trilineage-temporal-atlas"
+keywords:
+  - mesenchymal stromal cells
+  - umbilical cord
+  - trilineage differentiation
+  - time-course RNA-seq
+  - lineage specificity
+  - biomarkers
+  - reference genes

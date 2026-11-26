@@ -1,0 +1,10 @@
+short_id,organism,accession,length_bp,gc_pct,n_rRNA_loci,ncbi_header
+M_hyorhinis,Mycoplasma hyorhinis HUB-1,NC_014448.1,839615,25.88,3,"NC_014448.1 Mesomycoplasma hyorhinis HUB-1, complete sequence"
+M_arginini,Mycoplasma arginini HAZ 145_1,NZ_AP014657.1,678592,26.38,6,"NZ_AP014657.1 Mycoplasmopsis arginini strain HAZ145_1 isolate Mycoplasma arginini #HAZ145_1 chromosome, complete genome"
+M_orale,Mycoplasma orale NCTC 10112,LR214940.1,736864,25.34,3,"LR214940.1 Mycoplasma orale strain NCTC10112 genome assembly, chromosome: 1"
+M_fermentans,Mycoplasma fermentans JER,NC_014552.1,977524,26.95,5,"NC_014552.1 Mycoplasmopsis fermentans JER, complete sequence"
+M_hominis,Mycoplasma hominis ATCC 23114 (PG21),NC_013511.1,665445,27.12,6,"NC_013511.1 Metamycoplasma hominis ATCC 23114, complete sequence"
+M_salivarium,Mycoplasma salivarium NCTC 10113,LR214938.1,1008941,23.75,6,"LR214938.1 Mycoplasma salivarium strain NCTC10113 genome assembly, chromosome: 1"
+M_genitalium,Mycoplasma genitalium G37,NC_000908.2,580076,31.69,3,"NC_000908.2 Mycoplasmoides genitalium G37, complete sequence"
+M_pneumoniae,Mycoplasma pneumoniae M129,NC_000912.1,816394,40.01,3,"NC_000912.1 Mycoplasmoides pneumoniae M129, complete sequence"
+A_laidlawii,Acholeplasma laidlawii PG-8A,NC_010163.1,1496992,31.93,6,"NC_010163.1 Acholeplasma laidlawii PG-8A, complete sequence"

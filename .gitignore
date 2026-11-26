@@ -1,0 +1,28 @@
+# R and RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Large data and generated outputs
+data/AdipoMSC/
+data/OstMSC/
+data/ChoMSC/
+data/CrossLineage/
+data/ExternalValidation15/
+*.rds
+*.RData
+*.tsv
+*.tsv.gz
+*.txt.gz
+*.fastq
+*.fastq.gz
+*.bam
+
+# Logs and temporary files
+*.log
+*.tmp
+__pycache__/
+.DS_Store
+Thumbs.db
