@@ -59,7 +59,7 @@ source("install_dependencies.R")
 
 ## Data Availability and Directory Setup
 
-Raw RNA-seq reads are archived in the Genome Sequence Archive for Human (GSA-Human, CNCB-NGDC) under BioProject accession `PRJCA080818` (controlled access, released upon publication with reviewer access provided upon submission; see [`data/README.md`](data/README.md)). Expected directory layout, upstream METI-FS summary inputs, and external dataset preparation instructions are documented in [`data/README.md`](data/README.md).
+Raw RNA-seq reads are archived in the Genome Sequence Archive for Human (GSA-Human, CNCB-NGDC) under BioProject accession `PRJCA080818` and dataset accession `HRA022717` (https://ngdc.cncb.ac.cn/gsa-human; controlled access, released upon publication with reviewer access provided upon submission; see [`data/README.md`](data/README.md)). A permanent Zenodo snapshot of this repository is archived at https://doi.org/10.5281/zenodo.24575291. Expected directory layout, upstream METI-FS summary inputs, and external dataset preparation instructions are documented in [`data/README.md`](data/README.md).
 
 Set `MSC_BASE_DIR` to the directory containing the per-lineage and external validation folders (defaults to `./data`):
 
