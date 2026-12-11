@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or temporal atlas in your work, please cite the accompanying manuscript."
-title: "A temporal transcriptomic atlas of trilineage differentiation in umbilical cord mesenchymal stromal cells reveals asynchronous, transient and convergent lineage programmes"
+title: "Lineage programmes in umbilical cord mesenchymal stromal cell trilineage differentiation diverge asynchronously, transiently and convergently rather than progressively"
 type: software
 authors:
   - family-names: "Zhang"
@@ -30,8 +30,8 @@ authors:
   - family-names: "Wang"
     given-names: "Ping"
     affiliation: "Shenzhen Institute for Drug Control"
-version: "1.0.0"
-date-released: "2026-11-23"
+version: "1.1.0"
+date-released: "2026-12-11"
 license: "MIT"
 repository-code: "https://github.com/zhenzhensiat/hucmsc-trilineage-temporal-atlas"
 keywords:
